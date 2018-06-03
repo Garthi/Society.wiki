@@ -8,9 +8,9 @@ Sorry, the first draft is written here in German
 In Diesen entwurf gehen wir von ein Mittelalterlichen Roleplay mit dem Rustic mod aus
 
 |=Berufszweig|=Berufe|=Lehrling|=Lehrling Stuffe 2|=Geselle|=Meister|
-|**Holzarbeiter**\\//Kann eine Axt benutzen//|[[Holzfäller]]|//Kann Eichen- und Birken- bäume abbauen//|//Kann Kirsch- und Fichten- bäume abbauen|Kann jetzt Tropen- und Akazie- bäume abbauen|Kann jetzt Schwarzeichen- und Eisenholz- bäume abbauen|
-||[[Zimmerer]]|//Kann Eichen und Birken Bretter herstellen//|//Kann Kirsch- und Fichten- bäume verarbeiten\\Zusätzlich kann er jetzt auch Stufen Herstellen|||
-||[[Tischler]]|//Kann Eichen und Birken Türen bauen//|Kann jetzt auch Kirsch und Fichten bretter verarbeiten\\Zusätzlich kann er jetzt auch Falltüren bauen|||
+|**Holzverarbeitung**\\//Kann eine Axt benutzen//|[[Holzfäller]]|//Abbauen:\\Eichen- und Birkenbäume//|//Abbauen:\\Kirsch- und Fichtenbäume|//Abbauen:\\Tropen- und Akazienbäume|//Abbauen:\\Schwarzeichen- und Eisenbäume|
+||[[Zimmerer]]|//Verarbeiten:\\Eichen und Birken\\\\Herstellen:\\Bretter und Erntestangen//|//Verarbeiten:\\ Kirschen und Fichten\\\\Herstellen:\\Stufen//|//Verarbeiten:\\ Tropen und Akazie\\\\Herstellen:\\Treppen//|//Verarbeiten:\\ Schwarzeiche und Eisenholz\\\\Herstellen:\\Farbige Holzbretter//|
+||[[Tischler]]|//Verarbeiten:\\Eichen- und Birkenbretter\\\\Herstellen:\\Türen und Falltüren//|//Verarbeiten:\\Kirsch- und Fichtenbretter\\\\Herstellen:\\Tische und Stühle//|//Verarbeiten:\\Tropen- und Akazienbretter\\\\Herstellen:\\Zäune, Schrank und Bienenstock//|//Verarbeiten:\\Schwarzeichen-, Eisen- und Farbige Holzbretter\\\\Herstellen:\\Fässer und Wanne//|
 
 
 ----
