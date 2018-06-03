@@ -3,7 +3,7 @@ Sorry, the first draft is written here in German
 
 Ein erster entwurf, angelehnt an Minecraft Vanilla
 
-|**Holzfäller**\\//Kann eine Axt benutzen \\und Eichenbäume abbauen//|
+|**[[https://github.com/Garthi/RolePlay-Skills/wiki/Holzf%C3%A4ller|Holzfäller]]**\\//Kann eine Axt benutzen \\und Eichenbäume abbauen//|
 |**Minenarbeiter**\\//Kann eine Spitzhacke benutzen\\und Bruchstein abbauen//|
 |**Bauer**\\//Kann eine Harke benutzen\\und kann getreide anbauen//|
 |**Stadtwache**\\Kann ein Schwert benutzen\\|
