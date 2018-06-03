@@ -1,9 +1,40 @@
 Sorry, the first draft is written here in German
---
 
-Ein erster entwurf, angelehnt an Minecraft Vanilla
 
-|**[[Holzfäller]]**\\//Kann eine Axt benutzen \\und Eichenbäume abbauen//|
-|**[[Minenarbeiter]]**\\//Kann eine Spitzhacke benutzen\\und Bruchstein abbauen//|
-|**[[Bauer]]**\\//Kann eine Harke benutzen\\und kann getreide anbauen//|
-|**[[Stadtwache]]**\\Kann ein Schwert benutzen\\|
+----
+
+
+
+In Diesen entwurf gehen wir von ein Mittelalterlichen Roleplay mit dem Rustic mod aus
+
+|=Berufszweig|=Berufe|=Lehrling|=Lehrling Stuffe 2|=Geselle|=Meister|
+|**Holzarbeiter**\\//Kann eine Axt benutzen//|[[Holzfäller]]|//Kann Eichen- und Birken- bäume abbauen//|//Kann Kirsch- und Fichten- bäume abbauen|Kann jetzt Tropen- und Akazie- bäume abbauen|Kann jetzt Schwarzeichen- und Eisenholz- bäume abbauen|
+||[[Zimmerer]]|//Kann Eichen und Birken Bretter herstellen//|//Kann Kirsch- und Fichten- bäume verarbeiten\\Zusätzlich kann er jetzt auch Stufen Herstellen|||
+||[[Tischler]]|//Kann Eichen und Birken Türen bauen//|Kann jetzt auch Kirsch und Fichten bretter verarbeiten\\Zusätzlich kann er jetzt auch Falltüren bauen|||
+
+
+----
+
+
+||[[Minenarbeiter]]|
+|**Stinearbeiter**\\//Kann eine Spitzhacke benutzen//||
+||[[Steinmetz]]|
+
+
+----
+
+
+||[[Gemüsebauer]]|
+|**Landwirtschaft**\\//Kann eine Harke benutzen//||
+||[[Obstbauer]]|
+||[[Viehzucht]]|
+||[[Winzer]]|
+||[[Imker]]|
+
+
+----
+
+
+||[[Stadtwache]]|
+|**Wache**\\Kann ein Schwert benutzen\\||
+||[[Kundschafter]]|
