@@ -6,3 +6,4 @@ Ein erster entwurf, angelehnt an Minecraft Vanilla
 |**Holzfäller**\\//Kann eine Axt benutzen \\und Eichenbäume abbauen//|
 |**Minenarbeiter**\\//Kann eine Spitzhacke benutzen\\und Bruchstein abbauen//|
 |**Bauer**\\//Kann eine Harke benutzen\\und kann getreide anbauen//|
+|**Stadtwache**\\Kann ein Schwert nutzen\\|
